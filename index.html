@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estação Meteorológica Escolar</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="cabecalho">
+        <img src="img/adherbal.png" alt="Logo da escola" class="cabecalho-imagem">
+        <nav class="cabecalho-menu">
+            <a class="cabecalho-menu-item" href="#sobre">Sobre</a>
+            <a class="cabecalho-menu-item" href="#galeria">Galeria</a>
+            <a class="cabecalho-menu-item" href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <main class="conteudo">
+        <section id="sobre" class="conteudo-principal">
+            <div class="conteudo-principal-escrito">
+                <h1 class="conteudo-titulo">Estação Meteorológica Escolar</h1>
+                <p class="conteudo-texto">Este projeto foi desenvolvido pelos alunos da E.E. PEI Adherbal de Paula Ferreira utilizando ESP32 e sensores climáticos para monitorar dados como temperatura, umidade e pressão em tempo real. A proposta integra Física, Geografia, Tecnologia e Matemática em uma experiência interdisciplinar prática e inovadora.</p>
+            </div>
+            <img src="img/estacao-inteira.png" alt="Foto da estação montada" class="conteudo-imagem">
+        </section>
+
+        <section id="galeria" class="galeria">
+            <h2>Galeria de Imagens</h2>
+            <div class="galeria-imagens">
+                <img src="img/eletiva.jpeg" alt="Alunos montando o projeto">
+                <img src="img/site.jpeg" alt="Site exibindo dados">
+                <img src="img/visor.jpeg" alt="Visor com informações climáticas">
+            </div>
+        </section>
+
+        <section id="contato" class="contato">
+            <h2>Fale com a equipe</h2>
+            <form class="formulario">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="mensagem">Mensagem:</label>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="rodape">
+        <p>Projeto desenvolvido pelos alunos da E.E. PEI Adherbal de Paula Ferreira – 2025.</p>
+    </footer>
+</body>
+</html>

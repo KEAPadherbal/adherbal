@@ -1,0 +1,113 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #ffffff;
+    color: #333;
+}
+
+.cabecalho {
+    background-color: #003366;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.cabecalho-imagem {
+    height: 60px;
+}
+
+.cabecalho-menu-item {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.conteudo {
+    padding: 20px;
+}
+
+.conteudo-principal {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.conteudo-principal-escrito {
+    max-width: 600px;
+}
+
+.conteudo-titulo {
+    font-size: 2em;
+    color: #003366;
+    margin-bottom: 15px;
+}
+
+.conteudo-texto {
+    font-size: 1.1em;
+}
+
+.conteudo-imagem {
+    max-width: 400px;
+    border-radius: 10px;
+}
+
+.galeria {
+    margin-bottom: 40px;
+}
+
+.galeria-imagens {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.galeria-imagens img {
+    width: 300px;
+    border-radius: 10px;
+}
+
+.contato {
+    margin-bottom: 40px;
+}
+
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 500px;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+.formulario button {
+    padding: 10px;
+    background-color: #003366;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.rodape {
+    background-color: #f4f4f4;
+    text-align: center;
+    padding: 15px;
+    font-style: italic;
+}
